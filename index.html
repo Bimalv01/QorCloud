@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QorCloud — Cloud, Hosting, On-Premises, Cybersecurity, DevOps &amp; Software</title>
+  <meta name="description" content="QorCloud delivers Cloud Solutions, Hosting & Server Management, On-Premises Infrastructure, Cybersecurity, DevOps & Automation, and Software & Application Development." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll-Driven Hairline Laser -->
+  <div class="scroll-beam-track" aria-hidden="true">
+    <div class="scroll-beam-fill" id="scrollBeam"></div>
+  </div>
+
+  <!-- Ambient Neural Mesh Canvas + Crimson & Navy Aurora -->
+  <canvas id="prismCanvas" class="prism-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="aurora aurora-crimson"></div>
+    <div class="aurora aurora-navy"></div>
+    <div class="aurora aurora-azure"></div>
+    <div class="dot-grid-overlay"></div>
+    <div class="noise-layer"></div>
+  </div>
+
+  <!-- Floating Glass Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="QorCloud Home">
+        <img src="assets/qorcloud-logo-dark.svg" alt="QorCloud" class="brand-logo-svg" />
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#services">Services</a>
+        <a href="#capabilities">Deep Dive</a>
+        <a href="#approach">Our Approach</a>
+        <a href="#delivery">Architecture</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cmd-trigger" id="cmdOpenBtn" aria-label="Open command menu">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span>Quick Menu</span>
+          <kbd>&#8984;K</kbd>
+        </button>
+        <button type="button" class="btn btn-ghost btn-sm" data-open-modal="audit">Security Audit</button>
+        <button type="button" class="btn btn-primary btn-sm btn-sheen" data-open-modal="project">Let&rsquo;s Talk</button>
+        <button type="button" class="mobile-toggle" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav aria-label="Mobile Navigation">
+        <a href="#services">Services</a>
+        <a href="#capabilities">Deep Dive</a>
+        <a href="#approach">Our Approach</a>
+        <a href="#delivery">Architecture</a>
+        <a href="#faq">FAQ</a>
+        <div class="mobile-drawer-cta">
+          <button type="button" class="btn btn-ghost" data-open-modal="audit">Security Audit</button>
+          <button type="button" class="btn btn-primary" data-open-modal="project">Let&rsquo;s Talk</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="heroSection">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="pill-badge">
+            <span class="pulse-dot"></span>
+            <span>Cloud &bull; DevOps &bull; Cybersecurity &bull; Software</span>
+          </div>
+
+          <h1 class="hero-title">
+            Build. Deploy.<br />
+            Scale with<br />
+            <span class="gradient-text">Confidence.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            We understand your requirements first, identify the right technology, and deliver reliable cloud, server, on-premises, cybersecurity, DevOps, and software solutions at the minimum practical cost.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#services" class="btn btn-primary btn-lg btn-sheen">
+              <span>Explore Our Services</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <button type="button" class="btn btn-glass btn-lg" data-open-modal="project">
+              <span>Talk to Our Team</span>
+            </button>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value">06</span>
+              <span class="metric-label">Core Service Pillars</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">Cloud + On-Prem</span>
+              <span class="metric-label">Hybrid Ready</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">6-Step</span>
+              <span class="metric-label">Delivery Approach</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">Cost-First</span>
+              <span class="metric-label">Practical Architecture</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive 3D Spatial QorCloud Console -->
+        <div class="hero-visual">
+          <div class="scene-3d" id="heroScene3D">
+            <div class="prism-stage-3d" id="heroRig3D">
+              <div class="z-layer z-back">
+                <div class="prism-halo"></div>
+                <div class="orbit-ring ring-outer"></div>
+                <div class="orbit-ring ring-inner"></div>
+              </div>
+
+              <div class="z-layer z-mid glass-cloud-card spotlight-card" id="heroConsoleCard">
+                <div class="prism-horizon-line" aria-hidden="true"></div>
+
+                <div class="console-topbar">
+                  <div class="status-pill">
+                    <span class="dot-live"></span>
+                    <span>QORCLOUD // INFRA CORE</span>
+                  </div>
+                  <div class="hero-mode-switch" role="tablist" aria-label="Inspect Core Capability">
+                    <button type="button" class="mode-pill active" data-hero-mode="cloud" role="tab" aria-selected="true">Cloud</button>
+                    <button type="button" class="mode-pill" data-hero-mode="sec" role="tab" aria-selected="false">Security</button>
+                    <button type="button" class="mode-pill" data-hero-mode="dev" role="tab" aria-selected="false">DevOps</button>
+                  </div>
+                </div>
+
+                <div class="cloud-art-wrapper">
+                  <svg class="hero-cloud-svg" viewBox="0 0 552 388" fill="none" aria-label="QorCloud Official Network Cloud Mark">
+                    <defs>
+                      <linearGradient id="heroRedGlow" x1="30" y1="30" x2="520" y2="340" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#FF3B5C"/>
+                        <stop offset="55%" stop-color="#E11D48"/>
+                        <stop offset="100%" stop-color="#B91C2E"/>
+                      </linearGradient>
+                      <linearGradient id="heroLinePulse" x1="80" y1="376" x2="472" y2="376" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#E11D48" stop-opacity="0"/>
+                        <stop offset="35%" stop-color="#FF3B5C"/>
+                        <stop offset="70%" stop-color="#3B82F6"/>
+                        <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+                      </linearGradient>
+                      <filter id="crimsonGlow" x="-20%" y="-20%" width="140%" height="140%">
+                        <feGaussianBlur stdDeviation="8" result="blur"/>
+                        <feMerge>
+                          <feMergeNode in="blur"/>
+                          <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                      </filter>
+                    </defs>
+
+                    <path fill="url(#heroRedGlow)" fill-rule="evenodd" clip-rule="evenodd" filter="url(#crimsonGlow)" d="M540,239 L514,197 L482,138 L478,135 L443,136 L439,134 L439,129 L444,122 L443,115 L386,18 L278,17 L271,23 L234,87 L149,87 L144,90 L120,134 L113,136 L77,136 L18,238 L17,244 L77,349 L220,349 L348,258 L354,257 L360,260 L373,260 L390,253 L397,245 L401,235 L401,218 L398,205 L416,170 L420,167 L457,167 L464,171 L464,174 L491,218 L503,243 L476,290 L476,293 L461,316 L315,317 L275,344 L273,348 L276,350 L477,350 L483,344 L539,247 Z M332,216 L332,228 L325,236 L208,317 L98,317 L93,312 L55,244 L56,238 L94,171 L100,167 L114,167 L119,171 L143,218 L138,244 L140,256 L146,266 L158,275 L166,277 L176,277 L190,273 L198,267 L207,249 L207,237 L203,226 L203,218 L243,142 L247,139 L257,145 Z M217,120 L218,123 L176,202 L172,204 L147,156 L148,150 L166,120 Z M294,50 L367,50 L405,115 L406,123 L369,190 L365,192 L354,192 L264,108 L264,100 Z"/>
+                    <line x1="80" y1="376" x2="472" y2="376" stroke="url(#heroLinePulse)" stroke-width="3"/>
+                  </svg>
+                </div>
+
+                <div class="console-telemetry" id="heroTelemetry">
+                  <div class="telemetry-item">
+                    <span class="telemetry-k" id="heroTelLabel1">ENVIRONMENT</span>
+                    <strong class="telemetry-v" id="heroTelVal1">Cloud &amp; Hybrid</strong>
+                  </div>
+                  <div class="telemetry-item">
+                    <span class="telemetry-k" id="heroTelLabel2">SERVERS</span>
+                    <strong class="telemetry-v" id="heroTelVal2">Linux &amp; Windows</strong>
+                  </div>
+                  <div class="telemetry-item">
+                    <span class="telemetry-k" id="heroTelLabel3">FOCUS</span>
+                    <strong class="telemetry-v crimson-text" id="heroTelVal3">Cost Optimized</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cloud-floor-shadow" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Cue -->
+      <a href="#services" class="scroll-cue" aria-label="Scroll down to Our Services">
+        <span class="scroll-wheel"></span>
+        <span>EXPLORE OUR 6 SERVICES</span>
+      </a>
+    </section>
+
+    <!-- Engineering Stack Marquee -->
+    <section class="stack-marquee-section" aria-label="Technologies We Work With">
+      <div class="container marquee-label-row">
+        <span>TECHNOLOGIES &amp; PLATFORMS WE ENGINEER WITH</span>
+      </div>
+      <div class="marquee-viewport">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span class="tech-chip"><i class="dot-r"></i>AWS &amp; Azure</span>
+            <span class="tech-chip"><i class="dot-b"></i>Google Cloud</span>
+            <span class="tech-chip"><i class="dot-r"></i>Docker &amp; Kubernetes</span>
+            <span class="tech-chip"><i class="dot-b"></i>Jenkins &amp; GitHub Actions</span>
+            <span class="tech-chip"><i class="dot-r"></i>GitOps &amp; Argo CD</span>
+            <span class="tech-chip"><i class="dot-b"></i>Terraform &amp; Ansible</span>
+            <span class="tech-chip"><i class="dot-r"></i>Nginx &amp; Apache</span>
+            <span class="tech-chip"><i class="dot-b"></i>Linux &amp; Windows Server</span>
+            <span class="tech-chip"><i class="dot-r"></i>Prometheus &amp; Grafana</span>
+            <span class="tech-chip"><i class="dot-b"></i>SSL/TLS &amp; Firewall Hardening</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span class="tech-chip"><i class="dot-r"></i>AWS &amp; Azure</span>
+            <span class="tech-chip"><i class="dot-b"></i>Google Cloud</span>
+            <span class="tech-chip"><i class="dot-r"></i>Docker &amp; Kubernetes</span>
+            <span class="tech-chip"><i class="dot-b"></i>Jenkins &amp; GitHub Actions</span>
+            <span class="tech-chip"><i class="dot-r"></i>GitOps &amp; Argo CD</span>
+            <span class="tech-chip"><i class="dot-b"></i>Terraform &amp; Ansible</span>
+            <span class="tech-chip"><i class="dot-r"></i>Nginx &amp; Apache</span>
+            <span class="tech-chip"><i class="dot-b"></i>Linux &amp; Windows Server</span>
+            <span class="tech-chip"><i class="dot-r"></i>Prometheus &amp; Grafana</span>
+            <span class="tech-chip"><i class="dot-b"></i>SSL/TLS &amp; Firewall Hardening</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Services: 6 Complete Service Pillars (Bento Grid) -->
+    <section id="services" class="section reveal-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Our Services</span>
+          <h2>Six Specialized Pillars. <span class="gradient-text">One Reliable Partner.</span></h2>
+          <p>From cloud infrastructure and on-premises systems to cybersecurity, DevOps automation, and custom software development.</p>
+        </div>
+
+        <div class="services-bento-grid">
+          <!-- 1. Cloud Solutions -->
+          <article class="bento-card service-bento spotlight-card" data-jump-service="cloud">
+            <div class="bento-head">
+              <div class="pillar-icon icon-crimson">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+              </div>
+              <span class="bento-tag">01 // CLOUD SOLUTIONS</span>
+            </div>
+            <h3>Cloud Solutions</h3>
+            <ul class="service-checklist">
+              <li>Cloud Infrastructure Setup &amp; Management</li>
+              <li>Cloud Migration</li>
+              <li>Cloud Storage &amp; Backup</li>
+              <li>Cloud Cost Optimization</li>
+              <li>Hybrid Cloud Solutions</li>
+            </ul>
+            <button type="button" class="service-inspect-btn" data-select-service="cloud">Inspect Architecture &rarr;</button>
+          </article>
+
+          <!-- 2. Hosting & Server Management -->
+          <article class="bento-card service-bento spotlight-card" data-jump-service="hosting">
+            <div class="bento-head">
+              <div class="pillar-icon icon-azure">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><line x1="6" y1="6.5" x2="6.01" y2="6.5"/><line x1="6" y1="17.5" x2="6.01" y2="17.5"/></svg>
+              </div>
+              <span class="bento-tag">02 // HOSTING &amp; SERVERS</span>
+            </div>
+            <h3>Hosting &amp; Server Management</h3>
+            <ul class="service-checklist">
+              <li>Website &amp; Application Hosting</li>
+              <li>VPS &amp; Dedicated Server Management</li>
+              <li>Linux &amp; Windows Server Administration</li>
+              <li>Nginx &amp; Apache Configuration</li>
+              <li>Database Management</li>
+              <li>SSL, DNS &amp; Domain Configuration</li>
+              <li>Server Monitoring &amp; Maintenance</li>
+            </ul>
+            <button type="button" class="service-inspect-btn" data-select-service="hosting">Inspect Architecture &rarr;</button>
+          </article>
+
+          <!-- 3. On-Premises Infrastructure -->
+          <article class="bento-card service-bento spotlight-card" data-jump-service="onprem">
+            <div class="bento-head">
+              <div class="pillar-icon icon-navy">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10"/><path d="M7 12h10"/><path d="M7 16h4"/></svg>
+              </div>
+              <span class="bento-tag">03 // ON-PREMISES INFRA</span>
+            </div>
+            <h3>On-Premises Infrastructure</h3>
+            <ul class="service-checklist">
+              <li>On-Premises Server Setup &amp; Configuration</li>
+              <li>Network &amp; Infrastructure Management</li>
+              <li>Virtual Machine &amp; Virtualization Setup</li>
+              <li>Storage &amp; Backup Configuration</li>
+              <li>Infrastructure Migration &amp; Optimization</li>
+              <li>Technical Support &amp; Maintenance</li>
+            </ul>
+            <button type="button" class="service-inspect-btn" data-select-service="onprem">Inspect Architecture &rarr;</button>
+          </article>
+
+          <!-- 4. Cybersecurity -->
+          <article class="bento-card service-bento spotlight-card" data-jump-service="cybersec">
+            <div class="bento-head">
+              <div class="pillar-icon icon-crimson">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <span class="bento-tag">04 // CYBERSECURITY</span>
+            </div>
+            <h3>Cybersecurity</h3>
+            <ul class="service-checklist">
+              <li>Server Hardening</li>
+              <li>Firewall Configuration</li>
+              <li>Vulnerability Assessment</li>
+              <li>Access Control &amp; Security Management</li>
+              <li>SSL/TLS Security</li>
+              <li>Database &amp; Application Security</li>
+              <li>Security Monitoring &amp; Auditing</li>
+            </ul>
+            <button type="button" class="service-inspect-btn" data-select-service="cybersec">Inspect Architecture &rarr;</button>
+          </article>
+
+          <!-- 5. DevOps & Automation -->
+          <article class="bento-card service-bento spotlight-card" data-jump-service="devops">
+            <div class="bento-head">
+              <div class="pillar-icon icon-azure">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              </div>
+              <span class="bento-tag">05 // DEVOPS &amp; AUTOMATION</span>
+            </div>
+            <h3>DevOps &amp; Automation</h3>
+            <ul class="service-checklist">
+              <li>CI/CD Pipeline Implementation</li>
+              <li>Docker &amp; Containerization</li>
+              <li>Kubernetes Deployment &amp; Management</li>
+              <li>Jenkins Automation</li>
+              <li>GitOps &amp; Argo CD</li>
+              <li>Infrastructure as Code</li>
+              <li>Monitoring &amp; Logging</li>
+            </ul>
+            <button type="button" class="service-inspect-btn" data-select-service="devops">Inspect Architecture &rarr;</button>
+          </article>
+
+          <!-- 6. Software & Application Development -->
+          <article class="bento-card service-bento spotlight-card" data-jump-service="software">
+            <div class="bento-head">
+              <div class="pillar-icon icon-navy">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <span class="bento-tag">06 // SOFTWARE &amp; APPS</span>
+            </div>
+            <h3>Software &amp; Application Development</h3>
+            <ul class="service-checklist">
+              <li>Business Website Development</li>
+              <li>Custom Web Application Development</li>
+              <li>Frontend &amp; Backend Development</li>
+              <li>API Development &amp; Integration</li>
+              <li>Database Design &amp; Development</li>
+              <li>Business Dashboards &amp; Reporting</li>
+              <li>Application Deployment &amp; Maintenance</li>
+            </ul>
+            <button type="button" class="service-inspect-btn" data-select-service="software">Inspect Architecture &rarr;</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 6-Service Deep-Dive Explorer -->
+    <section id="capabilities" class="section reveal-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Service Blueprint Explorer</span>
+          <h2>Inspect Every Discipline <span class="gradient-text">In Detail</span></h2>
+          <p>Switch between all six QorCloud service areas to see concrete deliverables and implementation configurations.</p>
+        </div>
+
+        <div class="discipline-tabs" role="tablist" aria-label="QorCloud Six Core Services">
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="cloud">01 Cloud</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="hosting">02 Hosting &amp; Servers</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="onprem">03 On-Premises</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="cybersec">04 Cybersecurity</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="devops">05 DevOps</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="software">06 Software &amp; Apps</button>
+        </div>
+
+        <div class="discipline-panel spotlight-card" id="disciplinePanel">
+          <div class="panel-info">
+            <div class="panel-tag" id="panelTag">01 &bull; CLOUD SOLUTIONS</div>
+            <h3 id="panelTitle">Scalable Cloud Infrastructure, Migration &amp; Cost Control</h3>
+            <p id="panelDesc">
+              We architect, migrate, and optimize cloud and hybrid cloud infrastructure so your workloads run reliably without unnecessary spend.
+            </p>
+            <ul class="panel-bullets" id="panelBullets"></ul>
+            <div class="panel-stats" id="panelStats"></div>
+          </div>
+
+          <div class="panel-code-card">
+            <div class="code-header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="code-filename" id="codeFilename">cloud/infrastructure.tf</span>
+              <button type="button" class="copy-btn" data-copy-target="disciplineCode">Copy</button>
+            </div>
+            <pre class="code-block"><code id="disciplineCode"></code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Approach (6-Step Methodology + Our Promise + 3D Interactive Stage) -->
+    <section id="approach" class="prism-voyage" aria-label="Our 6-Step Engineering Approach">
+      <div class="voyage-sticky">
+        <div class="container voyage-grid">
+          <!-- Left: 6-Step Approach -->
+          <div class="voyage-narrative">
+            <span class="section-eyebrow">Our Approach</span>
+            <h2 class="voyage-heading">
+              Six Steps to <span class="gradient-text">Reliable Delivery</span>
+            </h2>
+
+            <div class="approach-steps" id="voyageSteps">
+              <button type="button" class="voyage-step active" data-phase="0">
+                <span class="step-num crimson">01</span>
+                <div>
+                  <h3>Understand Customer Requirements</h3>
+                  <p>We begin by listening closely to your goals, constraints, and operational priorities.</p>
+                </div>
+              </button>
+              <button type="button" class="voyage-step" data-phase="1">
+                <span class="step-num azure">02</span>
+                <div>
+                  <h3>Analyze Existing Infrastructure &amp; Business Needs</h3>
+                  <p>Audit current servers, cloud setup, networks, and workflows for bottlenecks and risks.</p>
+                </div>
+              </button>
+              <button type="button" class="voyage-step" data-phase="2">
+                <span class="step-num crimson">03</span>
+                <div>
+                  <h3>Identify the Most Suitable Technology &amp; Solution</h3>
+                  <p>Select practical, proven tools across cloud, on-prem, security, and software.</p>
+                </div>
+              </button>
+              <button type="button" class="voyage-step" data-phase="3">
+                <span class="step-num azure">04</span>
+                <div>
+                  <h3>Propose a Cost-Effective Implementation Plan</h3>
+                  <p>Present a transparent roadmap built for maximum reliability at minimum practical cost.</p>
+                </div>
+              </button>
+              <button type="button" class="voyage-step" data-phase="4">
+                <span class="step-num crimson">05</span>
+                <div>
+                  <h3>Implement, Deploy &amp; Test</h3>
+                  <p>Provision infrastructure, automate pipelines, harden security, and verify thoroughly.</p>
+                </div>
+              </button>
+              <button type="button" class="voyage-step" data-phase="5">
+                <span class="step-num azure">06</span>
+                <div>
+                  <h3>Provide Ongoing Support &amp; Maintenance</h3>
+                  <p>Continuous monitoring, patching, backups, and technical support as your business grows.</p>
+                </div>
+              </button>
+            </div>
+
+            <div class="voyage-progress-rail">
+              <div class="voyage-progress-bar" id="voyageProgressBar"></div>
+            </div>
+          </div>
+
+          <!-- Right: 3D Rotating QorCloud Cube + Our Promise Callout -->
+          <div class="voyage-stage-col">
+            <div class="voyage-stage">
+              <div class="cube-environment">
+                <div class="voyage-halo" id="voyageHalo"></div>
+                <div class="gyro-ring gyro-1" id="gyro1"></div>
+                <div class="gyro-ring gyro-2" id="gyro2"></div>
+
+                <div class="prism-cube" id="prismCube">
+                  <div class="cube-face face-front">
+                    <span class="face-code">01 // LISTEN</span>
+                    <strong>Requirements &amp; Audit</strong>
+                    <small>Understand &bull; Analyze</small>
+                  </div>
+                  <div class="cube-face face-right">
+                    <span class="face-code">02 // PLAN</span>
+                    <strong>Right-Fit Tech</strong>
+                    <small>Suitable &bull; Cost-Effective</small>
+                  </div>
+                  <div class="cube-face face-back">
+                    <span class="face-code">03 // SHIP</span>
+                    <strong>Deploy &amp; Verify</strong>
+                    <small>Implement &bull; Test</small>
+                  </div>
+                  <div class="cube-face face-left">
+                    <span class="face-code">04 // SUSTAIN</span>
+                    <strong>Support &amp; Care</strong>
+                    <small>Monitor &bull; Maintain</small>
+                  </div>
+                  <div class="cube-face face-top">
+                    <span>QORCLOUD APPROACH</span>
+                  </div>
+                  <div class="cube-face face-bottom"></div>
+                </div>
+
+                <div class="holo-readout" id="holoReadout">
+                  <span class="holo-badge" id="holoBadge">STEP 01 &bull; DISCOVERY</span>
+                  <strong id="holoMetric">Understand Customer Requirements</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- Our Promise Card -->
+            <div class="promise-card spotlight-card">
+              <span class="promise-eyebrow">Our Promise</span>
+              <p class="promise-quote">
+                &ldquo;We understand your requirements first, identify the right solution, and deliver reliable technology at the minimum practical cost.&rdquo;
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D Infrastructure Stack + Live Verification Terminal + Official New Logo -->
+    <section id="delivery" class="section reveal-section">
+      <div class="container arch-grid">
+        <div class="arch-content">
+          <span class="section-eyebrow">Unified Stack</span>
+          <h2>Cloud, On-Premises, Security &amp; <span class="gradient-text">Software in Harmony.</span></h2>
+          <p>
+            Select any layer to see how QorCloud connects application software, infrastructure operations, and security hardening.
+          </p>
+
+          <div class="iso-stack-wrapper" id="isoStack">
+            <button type="button" class="iso-plate active" data-layer="cybersec">
+              <span class="plate-edge"></span>
+              <div class="plate-content">
+                <span class="layer-badge crimson">03 &bull; CYBERSECURITY &amp; HARDENING</span>
+                <strong>Server Hardening, Firewalls, VAPT &amp; SSL/TLS</strong>
+              </div>
+            </button>
+            <button type="button" class="iso-plate" data-layer="infra">
+              <span class="plate-edge"></span>
+              <div class="plate-content">
+                <span class="layer-badge azure">02 &bull; CLOUD, HOSTING, ON-PREM &amp; DEVOPS</span>
+                <strong>Servers, Virtualization, Docker, K8s &amp; CI/CD</strong>
+              </div>
+            </button>
+            <button type="button" class="iso-plate" data-layer="software">
+              <span class="plate-edge"></span>
+              <div class="plate-content">
+                <span class="layer-badge navy">01 &bull; SOFTWARE &amp; APPLICATIONS</span>
+                <strong>Web Apps, APIs, Databases &amp; Business Dashboards</strong>
+              </div>
+            </button>
+          </div>
+
+          <div class="iso-detail-box" id="isoDetailBox">
+            <strong id="isoDetailTitle">Layer 03 &mdash; Cybersecurity &amp; Access Control</strong>
+            <p id="isoDetailText">Hardens servers, firewalls, databases, and applications with vulnerability assessments, SSL/TLS, access control, and ongoing security auditing.</p>
+          </div>
+        </div>
+
+        <div class="arch-terminal">
+          <div class="terminal-card spotlight-card">
+            <div class="code-header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="code-filename">qorcloud-deploy-verify</span>
+              <div class="terminal-actions">
+                <button type="button" class="copy-btn run-sim-btn" id="runSimBtn">&#9654; Replay</button>
+                <button type="button" class="copy-btn" data-copy-target="cliCommands">Copy</button>
+              </div>
+            </div>
+            <pre class="terminal-body" id="cliCommands"><span class="prompt">$</span> qorcloud deploy --verify
+<span class="prompt">&gt;</span> [Infra]    Provisioning cloud &amp; server stack...
+<span class="prompt">&gt;</span> [DevOps]   Running Jenkins / Argo CD GitOps sync...
+<span class="prompt">&gt;</span> [Security] Hardening firewall, SSL/TLS &amp; access control...</pre>
+            <div class="terminal-output" id="terminalOutput">
+              <div class="out-line"><span class="ok">&#10003;</span> Web app, APIs &amp; database health verified</div>
+              <div class="out-line"><span class="ok">&#10003;</span> Docker / Kubernetes workloads healthy &amp; monitored</div>
+              <div class="out-line"><span class="ok">&#10003;</span> Firewall, SSL/TLS &amp; automated backups active</div>
+              <div class="out-line dim">Reliable technology delivered at minimum practical cost.</div>
+            </div>
+          </div>
+
+          <div class="brand-emblem-card spotlight-card">
+            <div class="emblem-light-frame">
+              <img src="assets/qorcloud-logo.png" alt="QorCloud Official Logo" class="emblem-logo-img" />
+            </div>
+            <div class="emblem-meta">
+              <span class="emblem-label">Official Brand Identity</span>
+              <p><strong>QorCloud</strong> &mdash; Your Infrastructure. Our Engineering. Shared Success.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section faq-section reveal-section" id="faq">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="section-eyebrow">Questions</span>
+          <h2>Clear Answers Before We Build</h2>
+          <p>How QorCloud works with startups, growing businesses, and technical teams.</p>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How do you keep implementation costs practical without cutting corners?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>We follow our 6-step approach: we understand your requirements and analyze your existing infrastructure first, then recommend only the technology you genuinely need — avoiding over-engineered cloud bills or bloated tooling.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do you support both cloud and on-premises servers?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Yes. We manage public cloud (AWS, Azure, Google Cloud, DigitalOcean), VPS and dedicated servers, as well as on-premises virtualization, networking, storage, backups, and hybrid cloud setups.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Can we engage QorCloud for a single service like Cybersecurity or Server Management?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Yes. Whether you need Linux/Windows server administration, Nginx/Apache tuning, server hardening, CI/CD with Jenkins or Argo CD, or a custom web application, you can engage us for a focused scope or full-stack delivery.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do you provide ongoing monitoring and support after deployment?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Yes. Step 6 of our approach is ongoing support and maintenance — covering server monitoring, logging, security auditing, backups, and application updates.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Call to Action -->
+    <section class="section cta-section reveal-section">
+      <div class="container">
+        <div class="cta-banner spotlight-card">
+          <h2>Ready to Modernize Your <span class="gradient-text">Infrastructure &amp; Software?</span></h2>
+          <p>Tell us what you are building, migrating, or securing. We&rsquo;ll start by understanding your requirements and proposing a clear, cost-effective plan.</p>
+          <div class="cta-actions">
+            <button type="button" class="btn btn-primary btn-lg btn-sheen" data-open-modal="project">Start a Conversation</button>
+            <button type="button" class="btn btn-glass btn-lg" data-open-modal="audit">Request Security Assessment</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand" aria-label="QorCloud Home">
+          <img src="assets/qorcloud-logo-dark.svg" alt="QorCloud" class="brand-logo-svg" />
+        </a>
+        <p class="footer-tagline">Your Infrastructure. Our Engineering. Shared Success.</p>
+        <p class="footer-copy">&copy; 2026 QorCloud. Cloud &bull; Hosting &bull; On-Prem &bull; Cybersecurity &bull; DevOps &bull; Software.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Infrastructure</h4>
+        <a href="#services">Cloud Solutions</a>
+        <a href="#services">Hosting &amp; Server Management</a>
+        <a href="#services">On-Premises Infrastructure</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Engineering</h4>
+        <a href="#services">Cybersecurity</a>
+        <a href="#services">DevOps &amp; Automation</a>
+        <a href="#services">Software &amp; App Development</a>
+        <a href="#approach">Our Approach &amp; Promise</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <button type="button" class="footer-link-btn" data-open-modal="project">Start a Project</button>
+        <button type="button" class="footer-link-btn" data-open-modal="audit">Security Assessment</button>
+        <button type="button" class="footer-link-btn" id="copyEmailBtn">info@qorcloud.com</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Command Palette (⌘K / Ctrl+K) -->
+  <div class="cmd-backdrop" id="cmdModal" hidden aria-hidden="true">
+    <div class="cmd-dialog" role="dialog" aria-modal="true" aria-label="Quick Command Menu">
+      <div class="cmd-input-row">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="cmdInput" placeholder="Jump to any of our 6 services, Our Approach, or contact..." autocomplete="off" />
+        <kbd>ESC</kbd>
+      </div>
+      <div class="cmd-list" id="cmdList" role="listbox"></div>
+    </div>
+  </div>
+
+  <!-- Interactive Project / Security Audit Modal -->
+  <div class="modal-backdrop" id="accessModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close modal">&times;</button>
+      <div id="modalFormState">
+        <span class="section-eyebrow" id="modalEyebrow">Let&rsquo;s Talk</span>
+        <h3 id="modalTitle">Talk to QorCloud Engineering</h3>
+        <p id="modalDesc">Tell us your requirements and we will propose a practical, cost-effective plan.</p>
+
+        <form id="leadForm" class="lead-form" novalidate>
+          <div class="form-group">
+            <label for="leadName">Full Name</label>
+            <input type="text" id="leadName" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="leadEmail">Work Email</label>
+            <input type="email" id="leadEmail" name="email" placeholder="you@company.com" required />
+          </div>
+          <div class="form-group">
+            <label for="leadDiscipline">Service Needed</label>
+            <select id="leadDiscipline" name="discipline">
+              <option value="cloud">Cloud Solutions</option>
+              <option value="hosting">Hosting &amp; Server Management</option>
+              <option value="onprem">On-Premises Infrastructure</option>
+              <option value="cybersec">Cybersecurity</option>
+              <option value="devops">DevOps &amp; Automation</option>
+              <option value="software">Software &amp; Application Development</option>
+              <option value="endtoend">Multiple / End-to-End Solution</option>
+            </select>
+          </div>
+          <p class="form-error" id="formError" role="alert" hidden></p>
+          <button type="submit" class="btn btn-primary btn-full btn-sheen">Submit Enquiry</button>
+        </form>
+      </div>
+
+      <div id="modalSuccessState" hidden>
+        <div class="success-icon">&#10003;</div>
+        <h3>Enquiry Received</h3>
+        <p id="successMsg">Thanks! A QorCloud engineer will reach out shortly to understand your requirements.</p>
+        <button type="button" class="btn btn-glass btn-full" id="doneModalBtn">Back to QorCloud</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toastEl" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
