@@ -17,12 +17,12 @@
     <div class="scroll-beam-fill" id="scrollBeam"></div>
   </div>
 
-  <!-- Ambient Neural Mesh Canvas + Crimson & Navy Aurora -->
+  <!-- Ambient Neural Mesh Canvas + Red / White / Black Glow -->
   <canvas id="prismCanvas" class="prism-canvas" aria-hidden="true"></canvas>
   <div class="ambient-canvas" aria-hidden="true">
     <div class="aurora aurora-crimson"></div>
-    <div class="aurora aurora-navy"></div>
-    <div class="aurora aurora-azure"></div>
+    <div class="aurora aurora-white"></div>
+    <div class="aurora aurora-crimson-soft"></div>
     <div class="dot-grid-overlay"></div>
     <div class="noise-layer"></div>
   </div>
@@ -159,9 +159,9 @@
                       </linearGradient>
                       <linearGradient id="heroLinePulse" x1="80" y1="376" x2="472" y2="376" gradientUnits="userSpaceOnUse">
                         <stop offset="0%" stop-color="#E11D48" stop-opacity="0"/>
-                        <stop offset="35%" stop-color="#FF3B5C"/>
-                        <stop offset="70%" stop-color="#3B82F6"/>
-                        <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+                        <stop offset="35%" stop-color="#FF3358"/>
+                        <stop offset="70%" stop-color="#FFFFFF"/>
+                        <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
                       </linearGradient>
                       <filter id="crimsonGlow" x="-20%" y="-20%" width="140%" height="140%">
                         <feGaussianBlur stdDeviation="8" result="blur"/>
@@ -215,27 +215,27 @@
         <div class="marquee-track">
           <div class="marquee-group">
             <span class="tech-chip"><i class="dot-r"></i>AWS &amp; Azure</span>
-            <span class="tech-chip"><i class="dot-b"></i>Google Cloud</span>
+            <span class="tech-chip"><i class="dot-w"></i>Google Cloud</span>
             <span class="tech-chip"><i class="dot-r"></i>Docker &amp; Kubernetes</span>
-            <span class="tech-chip"><i class="dot-b"></i>Jenkins &amp; GitHub Actions</span>
+            <span class="tech-chip"><i class="dot-w"></i>Jenkins &amp; GitHub Actions</span>
             <span class="tech-chip"><i class="dot-r"></i>GitOps &amp; Argo CD</span>
-            <span class="tech-chip"><i class="dot-b"></i>Terraform &amp; Ansible</span>
+            <span class="tech-chip"><i class="dot-w"></i>Terraform &amp; Ansible</span>
             <span class="tech-chip"><i class="dot-r"></i>Nginx &amp; Apache</span>
-            <span class="tech-chip"><i class="dot-b"></i>Linux &amp; Windows Server</span>
+            <span class="tech-chip"><i class="dot-w"></i>Linux &amp; Windows Server</span>
             <span class="tech-chip"><i class="dot-r"></i>Prometheus &amp; Grafana</span>
-            <span class="tech-chip"><i class="dot-b"></i>SSL/TLS &amp; Firewall Hardening</span>
+            <span class="tech-chip"><i class="dot-w"></i>SSL/TLS &amp; Firewall Hardening</span>
           </div>
           <div class="marquee-group" aria-hidden="true">
             <span class="tech-chip"><i class="dot-r"></i>AWS &amp; Azure</span>
-            <span class="tech-chip"><i class="dot-b"></i>Google Cloud</span>
+            <span class="tech-chip"><i class="dot-w"></i>Google Cloud</span>
             <span class="tech-chip"><i class="dot-r"></i>Docker &amp; Kubernetes</span>
-            <span class="tech-chip"><i class="dot-b"></i>Jenkins &amp; GitHub Actions</span>
+            <span class="tech-chip"><i class="dot-w"></i>Jenkins &amp; GitHub Actions</span>
             <span class="tech-chip"><i class="dot-r"></i>GitOps &amp; Argo CD</span>
-            <span class="tech-chip"><i class="dot-b"></i>Terraform &amp; Ansible</span>
+            <span class="tech-chip"><i class="dot-w"></i>Terraform &amp; Ansible</span>
             <span class="tech-chip"><i class="dot-r"></i>Nginx &amp; Apache</span>
-            <span class="tech-chip"><i class="dot-b"></i>Linux &amp; Windows Server</span>
+            <span class="tech-chip"><i class="dot-w"></i>Linux &amp; Windows Server</span>
             <span class="tech-chip"><i class="dot-r"></i>Prometheus &amp; Grafana</span>
-            <span class="tech-chip"><i class="dot-b"></i>SSL/TLS &amp; Firewall Hardening</span>
+            <span class="tech-chip"><i class="dot-w"></i>SSL/TLS &amp; Firewall Hardening</span>
           </div>
         </div>
       </div>
@@ -273,7 +273,7 @@
           <!-- 2. Hosting & Server Management -->
           <article class="bento-card service-bento spotlight-card" data-jump-service="hosting">
             <div class="bento-head">
-              <div class="pillar-icon icon-azure">
+              <div class="pillar-icon icon-white">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><line x1="6" y1="6.5" x2="6.01" y2="6.5"/><line x1="6" y1="17.5" x2="6.01" y2="17.5"/></svg>
               </div>
               <span class="bento-tag">02 // HOSTING &amp; SERVERS</span>
@@ -294,7 +294,7 @@
           <!-- 3. On-Premises Infrastructure -->
           <article class="bento-card service-bento spotlight-card" data-jump-service="onprem">
             <div class="bento-head">
-              <div class="pillar-icon icon-navy">
+              <div class="pillar-icon icon-white">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10"/><path d="M7 12h10"/><path d="M7 16h4"/></svg>
               </div>
               <span class="bento-tag">03 // ON-PREMISES INFRA</span>
@@ -335,7 +335,7 @@
           <!-- 5. DevOps & Automation -->
           <article class="bento-card service-bento spotlight-card" data-jump-service="devops">
             <div class="bento-head">
-              <div class="pillar-icon icon-azure">
+              <div class="pillar-icon icon-white">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
               </div>
               <span class="bento-tag">05 // DEVOPS &amp; AUTOMATION</span>
@@ -356,7 +356,7 @@
           <!-- 6. Software & Application Development -->
           <article class="bento-card service-bento spotlight-card" data-jump-service="software">
             <div class="bento-head">
-              <div class="pillar-icon icon-navy">
+              <div class="pillar-icon icon-crimson">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
               </div>
               <span class="bento-tag">06 // SOFTWARE &amp; APPS</span>
@@ -440,7 +440,7 @@
                 </div>
               </button>
               <button type="button" class="voyage-step" data-phase="1">
-                <span class="step-num azure">02</span>
+                <span class="step-num mono">02</span>
                 <div>
                   <h3>Analyze Existing Infrastructure &amp; Business Needs</h3>
                   <p>Audit current servers, cloud setup, networks, and workflows for bottlenecks and risks.</p>
@@ -454,7 +454,7 @@
                 </div>
               </button>
               <button type="button" class="voyage-step" data-phase="3">
-                <span class="step-num azure">04</span>
+                <span class="step-num mono">04</span>
                 <div>
                   <h3>Propose a Cost-Effective Implementation Plan</h3>
                   <p>Present a transparent roadmap built for maximum reliability at minimum practical cost.</p>
@@ -468,7 +468,7 @@
                 </div>
               </button>
               <button type="button" class="voyage-step" data-phase="5">
-                <span class="step-num azure">06</span>
+                <span class="step-num mono">06</span>
                 <div>
                   <h3>Provide Ongoing Support &amp; Maintenance</h3>
                   <p>Continuous monitoring, patching, backups, and technical support as your business grows.</p>
@@ -556,14 +556,14 @@
             <button type="button" class="iso-plate" data-layer="infra">
               <span class="plate-edge"></span>
               <div class="plate-content">
-                <span class="layer-badge azure">02 &bull; CLOUD, HOSTING, ON-PREM &amp; DEVOPS</span>
+                <span class="layer-badge mono">02 &bull; CLOUD, HOSTING, ON-PREM &amp; DEVOPS</span>
                 <strong>Servers, Virtualization, Docker, K8s &amp; CI/CD</strong>
               </div>
             </button>
             <button type="button" class="iso-plate" data-layer="software">
               <span class="plate-edge"></span>
               <div class="plate-content">
-                <span class="layer-badge navy">01 &bull; SOFTWARE &amp; APPLICATIONS</span>
+                <span class="layer-badge outline">01 &bull; SOFTWARE &amp; APPLICATIONS</span>
                 <strong>Web Apps, APIs, Databases &amp; Business Dashboards</strong>
               </div>
             </button>

@@ -174,12 +174,12 @@ const ISO_LAYERS = {
 };
 
 const APPROACH_PHASES = [
-  { badge: 'STEP 01 • DISCOVERY', metric: 'Understand customer requirements', color: '#ff4d6d' },
-  { badge: 'STEP 02 • ANALYSIS', metric: 'Analyze existing infra & business needs', color: '#60a5fa' },
-  { badge: 'STEP 03 • SELECTION', metric: 'Identify suitable technology & solution', color: '#ff4d6d' },
-  { badge: 'STEP 04 • PLANNING', metric: 'Propose cost-effective implementation plan', color: '#60a5fa' },
-  { badge: 'STEP 05 • DELIVERY', metric: 'Implement, deploy and test thoroughly', color: '#ff4d6d' },
-  { badge: 'STEP 06 • SUPPORT', metric: 'Provide ongoing support & maintenance', color: '#60a5fa' }
+  { badge: 'STEP 01 • DISCOVERY', metric: 'Understand customer requirements', color: '#ff3358' },
+  { badge: 'STEP 02 • ANALYSIS', metric: 'Analyze existing infra & business needs', color: '#ffffff' },
+  { badge: 'STEP 03 • SELECTION', metric: 'Identify suitable technology & solution', color: '#ff3358' },
+  { badge: 'STEP 04 • PLANNING', metric: 'Propose cost-effective implementation plan', color: '#ffffff' },
+  { badge: 'STEP 05 • DELIVERY', metric: 'Implement, deploy and test thoroughly', color: '#ff3358' },
+  { badge: 'STEP 06 • SUPPORT', metric: 'Provide ongoing support & maintenance', color: '#ffffff' }
 ];
 
 const scrollState = { target: window.scrollY, current: window.scrollY };
@@ -435,7 +435,7 @@ function initVoyageJumpButtons() {
 }
 
 /* ==========================================================================
-   Subtle Neural Constellation Canvas (Crimson & Azure Palette)
+   Subtle Neural Constellation Canvas (Strict Red & White Palette)
    ========================================================================== */
 function initPrismAmbientCanvas() {
   const canvas = document.getElementById('prismCanvas');
@@ -444,7 +444,7 @@ function initPrismAmbientCanvas() {
   if (!ctx) return;
 
   const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const palette = ['225, 29, 72', '59, 130, 246', '56, 189, 248'];
+  const palette = ['225, 29, 72', '255, 255, 255', '185, 14, 43'];
   let width = 0;
   let height = 0;
   let nodes = [];
@@ -498,8 +498,8 @@ function initPrismAmbientCanvas() {
         const m = nodes[j];
         const dist = Math.hypot(n.x - m.x, n.y - m.y);
         if (dist < 135) {
-          const alpha = (1 - dist / 135) * 0.13;
-          ctx.strokeStyle = `rgba(96, 165, 250, ${alpha.toFixed(3)})`;
+          const alpha = (1 - dist / 135) * 0.12;
+          ctx.strokeStyle = `rgba(255, 255, 255, ${alpha.toFixed(3)})`;
           ctx.lineWidth = 0.8;
           ctx.beginPath();
           ctx.moveTo(n.x, n.y);

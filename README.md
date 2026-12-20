@@ -75,7 +75,7 @@ Modern, responsive static website for **QorCloud** — built with semantic HTML5
 
 ## Key Website Features
 
-- **Brand-Aligned Visual System**: Obsidian dark theme accented with QorCloud Crimson (`#E11D48`), Deep Navy (`#0A1224`), and Electric Blue (`#3B82F6`), paired with mouse-tracking spotlight cards and a subtle neural constellation canvas.
+- **Brand-Aligned Visual System**: Strict Red (`#E11D48`), White (`#FFFFFF`), and Black (`#050507`) logo color palette, paired with mouse-tracking spotlight cards and a subtle neural constellation canvas.
 - **Interactive 3D Hero Console**: Live capability mode switcher (`Cloud`, `Security`, `DevOps`) with interactive 3D perspective tilt on desktop.
 - **6-Pillar Service Bento Grid & Blueprint Explorer**: Full service overview cards linked to a 6-tab interactive deep-dive explorer with syntax-highlighted configuration previews and one-click copy.
 - **6-Step Approach 3D Choreography**: Scroll-linked 3D cube and progress rail on desktop, transitioning cleanly to interactive tap-to-inspect steps on tablets, mobile devices, and short viewports.
